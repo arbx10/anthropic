@@ -1,10 +1,11 @@
-# Skills placeholder
+# KOTO
 
 > Made for India, the USA, the UK, the EU and Singapore only. We do not offer it for use in any other place. This is a notice, not a licence term.
 
-A placeholder. No code ships here yet.
+A placeholder for Claude work. No code ships here yet.
 
-Not affiliated with, endorsed by or sponsored by Anthropic.
+KOTO is an independent project.
+It is not affiliated with, endorsed by or sponsored by Anthropic.
 Anthropic and Claude are trade marks of Anthropic.
 
 Our Claude skills live in [ffs](https://github.com/arbx10/ffs) and [raicut-skills](https://github.com/arbx10/raicut-skills).
