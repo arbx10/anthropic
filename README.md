@@ -7,7 +7,7 @@ A placeholder. No code ships here yet.
 Not affiliated with, endorsed by or sponsored by Anthropic.
 Anthropic and Claude are trade marks of Anthropic.
 
-Our Claude skills live in [ffs](https://github.com/arbx10/ffs) and [raicut-skills](https://github.com/arbx10/raicut-skills).
+Our Claude skills live in [RANG](https://github.com/arbx10/ffs) and [RITI](https://github.com/arbx10/raicut-skills).
 
 ## Credits
 
